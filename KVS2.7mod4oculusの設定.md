@@ -1,4 +1,4 @@
-3.3.1.	FreeGLUT
+*FreeGLUT
 freeglult-MSVC-3.0.0-2-mp.zipを展開して作成される「freeglut」フォルダを、「<BASE_DIR>\lib\」フォルダに移動する。
 環境変数「KVS_GLUT_DIR」として、「<BASE_DIR>\lib\freeglut」フォルダのフルパスを設定する。
 「freeglut」フォルダの配下で、「lib\x64」フォルダにある「freeglut.lib」を、「lib」フォルダに「glut32.lib」のファイル名でコピーする。
