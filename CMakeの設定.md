@@ -1,0 +1,1 @@
+cmake-3.16.3-win64-x64.zipを展開して作成される「cmake-3.16.3-win64-x64」フォルダを、「<BASE_DIR>\tools\」フォルダに移動する。
