@@ -12,10 +12,11 @@ glew-2.1.0-win32.zipを展開して作成される「glew-2.1.0」フォルダ�
 KVS2.7mod4oculus.zipを展開してできる「KVS2.7mod4oculus」フォルダを「<BASE_DIR>\」フォルダに移動する。
 環境変数「KVS_DIR」として、「<BASE_DIR>\lib\kvs」フォルダのフルパスを設定する。
   Toolsコマンドプロンプトで「<BASE_DIR>\KVS2.7mod4oculus」フォルダに移動し、以下のコマンドを実行する。
-<br>
-`nmake`
-<br>
-`nmake install`
+
+~~~
+nmake
+nmake install
+~~~
 
 「<BASE_DIR>\lib\kvs」フォルダ(KVS_DIR環境変数で設定したフォルダ)以下にKVS2.7mod4oculusの開発用ファイル一式がインストールされる。
 環境変数「Path」に「<BASE_DIR>\lib\kvs\bin」フォルダのフルパスを追加する。
